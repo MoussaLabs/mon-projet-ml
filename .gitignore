@@ -9,11 +9,7 @@ venv/
 # Jupyter
 .ipynb_checkpoints/
 
-# Données (on garde la structure des dossiers)
-data/raw/*
-data/processed/*
-!data/raw/.gitkeep
-!data/processed/.gitkeep
+# Données : les CSV (~9 Mo bruts + ~4 Mo traités) sont versionnés pour le projet
 
 # Modèles entraînés
 models/*
@@ -28,6 +24,9 @@ models/*
 # Suivi d'expériences
 mlruns/
 wandb/
+
+# Archive à déposer sur Moodle (non versionnée)
+livrable_preliminaire.zip
 
 # IDE / OS
 .vscode/
