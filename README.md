@@ -1,7 +1,7 @@
 # Prédire la note moyenne au brevet des collèges à partir de données publiques
 
 Projet de Machine Learning, M2 SIAD, Université de Lille (enseignant : N. Veerapen).
-Binôme : [NOM 1], [NOM 2].
+Binôme : Moussa Menhouk, [NOM 2].
 
 Dépôt : https://github.com/moussalabs/mon-projet-ml
 

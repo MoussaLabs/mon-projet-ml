@@ -7812,7 +7812,7 @@ a.anchor-link {
 <tbody>
 <tr>
 <td><strong>Binôme</strong></td>
-<td>[NOM 1], [NOM 2]</td>
+<td>Moussa Menhouk, [NOM 2]</td>
 </tr>
 <tr>
 <td><strong>Formation</strong></td>
@@ -7869,7 +7869,7 @@ a.anchor-link {
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h1 id="1.-Introduction-et-s%C3%A9lection-des-donn%C3%A9es">1. Introduction et sélection des données<a class="anchor-link" href="#1.-Introduction-et-s%C3%A9lection-des-donn%C3%A9es">¶</a></h1><h2 id="1.1-Contexte">1.1 Contexte<a class="anchor-link" href="#1.1-Contexte">¶</a></h2><ul>
 <li><strong>Le diplôme national du brevet (DNB)</strong> est passé en fin de troisième. Il comporte des épreuves écrites terminales. Les candidats sont répartis en série <strong>générale (G)</strong> et série <strong>professionnelle (P)</strong>. La variable <code>Note à l'écrit G</code> donne, pour chaque collège et chaque session, la <strong>note moyenne (sur 20) aux épreuves écrites des candidats de la série générale</strong>.</li>
-<li><strong>Les indicateurs de valeur ajoutée des collèges (IVAC)</strong> sont publiés chaque année par la DEPP (service statistique du ministère de l'Éducation nationale). Pour chaque collège, ils comparent le résultat <strong>observé</strong> au brevet au résultat <strong>attendu</strong>, c'est-à-dire celui qu'obtiendraient en moyenne des élèves aux caractéristiques comparables. L'écart entre les deux est la <strong>valeur ajoutée (VA)</strong> : une VA positive signifie que le collège fait mieux qu'attendu. [À COMPLÉTER : reprendre précisément, depuis la fiche officielle, la liste des caractéristiques prises en compte dans le calcul de l'attendu.]</li>
+<li><strong>Les indicateurs de valeur ajoutée des collèges (IVAC)</strong> sont publiés chaque année par la DEPP (service statistique du ministère de l'Éducation nationale). Pour chaque collège, ils comparent le résultat <strong>observé</strong> au brevet au résultat <strong>attendu</strong>, c'est-à-dire celui qu'obtiendraient en moyenne des élèves aux caractéristiques comparables. L'écart entre les deux est la <strong>valeur ajoutée (VA)</strong> : une VA positive signifie que le collège fait mieux qu'attendu. D'après le guide méthodologique IVAC 2025 de la DEPP, le modèle simule pour chaque élève sa note probable « en fonction de ses caractéristiques (âge, niveau scolaire à l'entrée en sixième, origine sociale et sexe) et des caractéristiques du collège dans lequel il évolue ». La fiche data.gouv.fr précise ces dernières : « pourcentage de filles, part d'élèves en retard scolaire, profil social et score moyen obtenu aux évaluations de sixième ». <strong>L'attendu officiel s'appuie donc sur des données individuelles (scores de sixième notamment) que nous n'avons pas.</strong></li>
 <li><strong>L'indice de position sociale (IPS)</strong> résume le milieu social des élèves d'un établissement à partir des professions et catégories socioprofessionnelles (PCS) de leurs parents. Plus il est élevé, plus le milieu est favorisé. La DEPP le publie par collège et par année scolaire.</li>
 </ul>
 <h2 id="1.2-Probl%C3%A9matique-et-cible">1.2 Problématique et cible<a class="anchor-link" href="#1.2-Probl%C3%A9matique-et-cible">¶</a></h2><blockquote>
@@ -7890,15 +7890,41 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="1.3-Processus-de-recherche-du-jeu-de-donn%C3%A9es">1.3 Processus de recherche du jeu de données<a class="anchor-link" href="#1.3-Processus-de-recherche-du-jeu-de-donn%C3%A9es">¶</a></h2><p>[À COMPLÉTER PAR NOUS : les sujets envisagés, les pistes écartées et pourquoi.]</p>
-<p><em>Pour mémoire, les pistes envisagées avant de retenir ce sujet :</em></p>
-<ul>
-<li>SECMAR (opérations de sauvetage en mer) ;</li>
-<li>les données essentielles de la commande publique (DECP, marchés publics) ;</li>
-<li>le Baromètre du numérique ;</li>
-<li>les avis de la CADA (Commission d'accès aux documents administratifs) ;</li>
-<li>la base ARIA (accidents industriels).</li>
-</ul>
+<h2 id="1.3-Processus-de-recherche-du-jeu-de-donn%C3%A9es">1.3 Processus de recherche du jeu de données<a class="anchor-link" href="#1.3-Processus-de-recherche-du-jeu-de-donn%C3%A9es">¶</a></h2><blockquote>
+<p>🤖 <strong>Brouillon rédigé par Claude (Anthropic) à partir de nos échanges, à relire et à reformuler par nous.</strong></p>
+</blockquote>
+<p>Nous avons cherché un jeu de données public, français, assez volumineux pour un apprentissage supervisé, avec une cible claire et, si possible, peu exploité en Machine Learning. Les pistes envisagées avant de retenir ce sujet :</p>
+<table>
+<thead>
+<tr>
+<th>Piste</th>
+<th>Pourquoi elle a été écartée</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SECMAR (opérations de sauvetage en mer)</td>
+<td>[raison à préciser par nous]</td>
+</tr>
+<tr>
+<td>Données essentielles de la commande publique (DECP, marchés publics)</td>
+<td>une recherche approfondie a trouvé un projet GitHub qui prédit déjà exactement la même cible (marché à offre unique) : sujet non nouveau</td>
+</tr>
+<tr>
+<td>Baromètre du numérique</td>
+<td>[raison à préciser par nous]</td>
+</tr>
+<tr>
+<td>Avis de la CADA (Commission d'accès aux documents administratifs)</td>
+<td>[raison à préciser par nous]</td>
+</tr>
+<tr>
+<td>Base ARIA (accidents industriels)</td>
+<td>[raison à préciser par nous]</td>
+</tr>
+</tbody>
+</table>
+<p>Nous avons retenu les indicateurs de valeur ajoutée des collèges (IVAC) croisés avec l'IPS parce que : la cible (note moyenne à l'écrit) est continue et toujours renseignée ; les données sont officielles, propres (aucun doublon, jointure à 99,99 %, § 2.4) et couvrent plusieurs sessions, ce qui permet un découpage temporel ; et le ministère publie sa propre note « attendue », qui fournit une <strong>référence de comparaison</strong> rare pour un projet étudiant.</p>
 </div>
 </div>
 </div>
@@ -7909,44 +7935,53 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="1.4-V%C3%A9rification-de-la-nouveaut%C3%A9">1.4 Vérification de la nouveauté<a class="anchor-link" href="#1.4-V%C3%A9rification-de-la-nouveaut%C3%A9">¶</a></h2><p>Le sujet exige de vérifier que ce jeu de données et cette problématique n'ont pas déjà été traités en Machine Learning. Voici les recherches à mener :</p>
+<h2 id="1.4-V%C3%A9rification-de-la-nouveaut%C3%A9">1.4 Vérification de la nouveauté<a class="anchor-link" href="#1.4-V%C3%A9rification-de-la-nouveaut%C3%A9">¶</a></h2><p>Le sujet exige de vérifier que ce jeu de données et cette problématique n'ont pas déjà été traités en Machine Learning.</p>
+<blockquote>
+<p>🤖 <strong>Recherches effectuées par Claude (Anthropic) le 18 décembre 2026</strong>, par moteur de recherche web et lecture des pages trouvées. Ces recherches ne sont <strong>pas exhaustives</strong> : les recherches directes sur kaggle.com et Google Scholar restent à faire par nous (dernière ligne du tableau).</p>
+</blockquote>
 <table>
 <thead>
 <tr>
 <th>Plateforme</th>
 <th>Requêtes / démarche</th>
-<th>Résultats trouvés (lien, cible, méthode)</th>
+<th>Résultats trouvés</th>
 <th>Conclusion</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Kaggle (datasets + notebooks)</td>
-<td>« brevet collège », « DNB », « IVAC », « valeur ajoutée collèges », « IPS collèges », « french middle school exam »</td>
-<td>[À COMPLÉTER PAR NOUS]</td>
-<td>[À COMPLÉTER PAR NOUS]</td>
+<td>GitHub</td>
+<td>recherche web : <code>"fr-en-indicateurs-valeur-ajoutee-colleges" github</code>, « valeur ajoutée collèges brevet IPS machine learning »</td>
+<td><strong><a href="https://github.com/ramp-kits/brevet">ramp-kits/brevet</a></strong> (Data Camp, Institut Polytechnique de Paris, dernier commit en mars 2020) : prédiction du <strong>taux de réussite</strong> au brevet des collèges <strong>publics</strong>, métrique RMSE normalisée, validation croisée aléatoire (<code>ShuffleSplit</code>). Variables : caractéristiques des collèges et données INSEE communales ; <strong>ni IPS ni IVAC</strong> dans les pages lues. Aucun dépôt utilisant le fichier IVAC trouvé.</td>
+<td>Domaine proche mais <strong>cible, données et protocole différents</strong> : pas d'IPS, pas de note à l'écrit, pas de comparaison avec l'attendu DEPP, découpage aléatoire et non temporel. À citer comme travail antérieur.</td>
 </tr>
 <tr>
-<td>GitHub</td>
-<td><code>brevet IPS</code>, <code>indicateurs valeur ajoutée collèges</code>, <code>fr-en-indicateurs-valeur-ajoutee-colleges</code>, <code>fr-en-ips-colleges</code></td>
-<td>[À COMPLÉTER PAR NOUS]</td>
-<td>[À COMPLÉTER PAR NOUS]</td>
+<td>Kaggle</td>
+<td>recherche web : « kaggle dataset brevet collèges France IPS DNB notebook »</td>
+<td>aucun résultat Kaggle</td>
+<td>rien trouvé par cette voie ; recherche directe à faire</td>
 </tr>
 <tr>
 <td>Google Scholar / HAL</td>
-<td>« prédiction résultats brevet IPS », « valeur ajoutée des collèges », « school value-added France machine learning »</td>
-<td>[À COMPLÉTER PAR NOUS]</td>
-<td>[À COMPLÉTER PAR NOUS]</td>
+<td>recherche web : « prédire résultats brevet collège indice de position sociale régression machine learning »</td>
+<td>publications de la DEPP : <a href="https://www.education.gouv.fr/sites/default/files/document/NI%2023.16-364089.pdf">Note d'information 23.16 sur l'IPS</a>, qui documente le lien entre IPS et résultats au brevet ; <a href="https://www.education.gouv.fr/sites/default/files/document/Depp_Guide_m%C3%A9thodologique_IVAC_2025.pdf-515492.pdf">guide méthodologique IVAC 2025</a>, qui décrit le modèle de l'attendu. Aucune étude de ML trouvée.</td>
+<td>le lien IPS–résultats est connu (c'est le point de départ, pas notre contribution) ; le modèle de la DEPP est <strong>notre référence</strong></td>
 </tr>
 <tr>
 <td>data.gouv.fr : réutilisations</td>
-<td>onglet « Réutilisations » des 3 jeux de données (§ 1.6)</td>
+<td>onglet « Réutilisations » des 3 jeux (§ 1.6), <strong>première page seulement</strong></td>
+<td>IVAC : 22 réutilisations (sur la 1re page : annuaires et guides pour les parents, cartes) ; IPS 2022 : 5 réutilisations (cartes, articles, DataCirco) ; IPS 2023+ : 35 réutilisations et API (sur la 1re page : cartes, annuaires, API)</td>
+<td>aucune réutilisation de type modèle prédictif sur les pages lues</td>
+</tr>
+<tr>
+<td><strong>À faire par nous</strong></td>
+<td>recherche directe sur kaggle.com (« brevet », « DNB », « IPS collèges ») et sur scholar.google.com, pages suivantes des réutilisations</td>
 <td>[À COMPLÉTER PAR NOUS]</td>
 <td>[À COMPLÉTER PAR NOUS]</td>
 </tr>
 </tbody>
 </table>
-<p>[À COMPLÉTER PAR NOUS : date des recherches et conclusion générale sur la nouveauté du sujet.]</p>
+<p><strong>Conclusion provisoire</strong> : le seul travail de ML proche trouvé (ramp-kits/brevet) prédit le taux de réussite des collèges publics sans IPS ni valeur ajoutée. Prédire la note à l'écrit à partir de l'IPS, avec un découpage temporel et une <strong>comparaison explicite au modèle officiel de la DEPP</strong>, n'a pas été trouvé.</p>
 </div>
 </div>
 </div>
@@ -7961,7 +7996,15 @@ a.anchor-link {
 <p>🤖 <strong>Contribution IA (Claude, Anthropic).</strong> Pendant la phase de recherche, une IA générative (Claude) a été utilisée pour <strong>proposer des jeux de données publics et des problématiques</strong>, pour réaliser une <strong>première analyse exploratoire</strong> des fichiers retenus (points relevés : correspondance entre session et année d'IPS, hausse de l'IPS du privé en 2023, anomalie de Mayotte, fuites de données) et pour produire le code de ce notebook (Claude Code). Tous les constats de l'IA ont été <strong>recalculés</strong> dans ce notebook ; aucun chiffre n'est repris sans vérification.</p>
 </blockquote>
 <p><strong>Notre analyse critique des propositions de l'IA :</strong></p>
-<p>[À COMPLÉTER PAR NOUS : analyse critique, idées pertinentes ou redondantes.]</p>
+<blockquote>
+<p>🤖 <strong>Brouillon rédigé par Claude (Anthropic), à relire et à reformuler par nous.</strong></p>
+</blockquote>
+<ul>
+<li><strong>Idées redondantes ou erronées</strong> : l'IA a affirmé à tort que le jeu DECP n'avait <strong>jamais</strong> été utilisé en ML, alors qu'un projet GitHub prédisait déjà la même cible (offre unique). Elle a aussi proposé <strong>Alim'confiance</strong>, un jeu déjà étudié. Ses affirmations de nouveauté ne sont donc pas fiables sans vérification : c'est pourquoi nous avons refait la recherche (§ 1.4).</li>
+<li><strong>Idées pertinentes, confirmées par le calcul</strong> : la correspondance entre session N et IPS (N−1)-(N), la hausse de l'IPS du privé en 2023 (+2,26 points mesurés, pour environ +3 annoncés par la fiche, § 2.6.6), la rupture à Mayotte et la liste des fuites de données.</li>
+<li><strong>Limite constatée</strong> : l'IA avait signalé l'anomalie de Mayotte sans en connaître la cause. Une recherche de source a montré que les épreuves de juin 2025 y avaient été annulées (§ 2.6.5) : une analyse exploratoire produite par une IA ne remplace pas la lecture des sources.</li>
+</ul>
+<p>[À COMPLÉTER PAR NOUS : notre propre avis.]</p>
 <p><em>Éléments factuels issus de nos échanges, à reprendre :</em></p>
 <ul>
 <li>l'IA avait d'abord affirmé que le jeu DECP n'avait <strong>jamais</strong> été utilisé en ML. Une recherche plus poussée a pourtant trouvé un projet GitHub qui prédit exactement la même cible (offre unique) ;</li>
@@ -8012,8 +8055,8 @@ a.anchor-link {
 </tr>
 </tbody>
 </table>
-<p>⚠️ La fiche du troisième jeu n'affiche <strong>pas de licence</strong>, contrairement aux deux autres jeux du même producteur. Nous le signalons. [À COMPLÉTER PAR NOUS : vérifier s'il existe une mention de licence ailleurs, par exemple sur le portail open data de l'Éducation nationale.]</p>
-<p><strong>Date de téléchargement</strong> : [À COMPLÉTER : la date de modification des fichiers téléchargés indique le 17 décembre 2026, à confirmer.]</p>
+<p>⚠️ La fiche du troisième jeu n'affiche <strong>pas de licence</strong>, contrairement aux deux autres jeux du même producteur. Nous le signalons. Le pied de page de data.gouv.fr indique que, « sauf indication contraire », le contenu du site est sous Licence Ouverte 2.0, mais il s'agit d'une mention générale du site, pas d'une licence propre à ce jeu. La fiche renvoie à la source originale, sur le portail open data de l'Éducation nationale (<a href="https://data.education.gouv.fr/explore/dataset/fr-en-ips-colleges-ap2023/">https://data.education.gouv.fr/explore/dataset/fr-en-ips-colleges-ap2023/</a>), dont nous n'avons pas vérifié la licence.</p>
+<p><strong>Date de téléchargement</strong> : 17 décembre 2026 (date des fichiers téléchargés). Dernières mises à jour affichées sur les fiches : 3 août 2026 (IVAC), 24 mai 2024 (IPS 2022), 27 novembre 2026 (IPS à partir de 2023).</p>
 </div>
 </div>
 </div>
@@ -8024,13 +8067,14 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="1.7-Avertissements-m%C3%A9thodologiques-officiels">1.7 Avertissements méthodologiques officiels<a class="anchor-link" href="#1.7-Avertissements-m%C3%A9thodologiques-officiels">¶</a></h2><p>Les points ci-dessous sont <strong>repris des fiches data.gouv.fr</strong> des jeux de données (§ 1.6). Ils sont vérifiés dans les données lorsque c'est possible (§ 2).</p>
+<h2 id="1.7-Avertissements-m%C3%A9thodologiques-officiels">1.7 Avertissements méthodologiques officiels<a class="anchor-link" href="#1.7-Avertissements-m%C3%A9thodologiques-officiels">¶</a></h2><p>Les points ci-dessous sont <strong>repris des fiches data.gouv.fr</strong> (§ 1.6) et des <strong>guides méthodologiques IVAC 2023 et 2025</strong> de la DEPP (pièces jointes du jeu IVAC). Ils sont vérifiés dans les données lorsque c'est possible (§ 2).</p>
 <ol>
-<li><strong>Rupture de série de l'IPS</strong> : la méthode de calcul de l'IPS a changé à la rentrée 2022 (source : fiche « Indices de position sociale dans les collèges (2022) »). Les IPS antérieurs ne sont pas comparables. C'est pour cette raison que la session 2022 du brevet n'a pas d'IPS dans nos fichiers.</li>
-<li><strong>Hausse de l'IPS du privé à la rentrée 2023</strong> : selon la fiche du jeu « à partir de 2023 », la disponibilité de la deuxième PCS des parents dans le privé sous contrat est passée d'environ 15 % à environ 75 %. Les IPS des collèges privés ont donc augmenté d'environ 3 points en moyenne. → Vérifié au § 2.6.6.</li>
-<li><strong>Marge d'erreur</strong> : la fiche indique une marge d'erreur d'environ 3 points sur l'IPS. De petits écarts d'IPS entre collèges ne sont donc pas significatifs. [À COMPLÉTER : citer la formulation exacte de la fiche.]</li>
-<li><strong>Seuils de publication de l'IVAC</strong> : les résultats bruts sont publiés si au moins 20 candidats sont présents en série générale. La VA ne l'est qu'à partir de 40 candidats, et elle n'est pas calculée si les scores aux évaluations de sixième sont retrouvés pour moins de 75 % des candidats. → Vérifié au § 2.3.4 : les seuils observés semblent avoir changé entre les sessions.</li>
-<li><strong>Seuil de publication de l'IPS</strong> : l'IPS n'est pas publié pour moins de 5 élèves. → Les valeurs manquantes sont vérifiées au § 2.3.1.</li>
+<li><strong>Rupture de série de l'IPS</strong> : la méthode de calcul a changé, « entraînant une rupture de série à partir de la rentrée 2022 : les valeurs de référence de l'indice ont changé et les élèves dont les PCS des deux parents sont non renseignées ne rentrent plus dans le calcul de l'IPS moyen de leur établissement » (fiches IPS). C'est pour cette raison que la session 2022 du brevet n'a pas d'IPS dans nos fichiers.</li>
+<li><strong>Hausse de l'IPS du privé à la rentrée 2023</strong> : dans le privé sous contrat, la deuxième PCS des parents « a connu une évolution très importante de son taux de disponibilité dans les bases (passant d'environ 15% à 75%) », et « les IPS des établissements privés ont augmenté à la rentrée 2023 (+3 points en moyenne) ». La fiche conclut que ces évolutions « doivent être interprétées avec précaution » (fiche IPS à partir de 2023). → Vérifié au § 2.6.6.</li>
+<li><strong>Marge d'erreur</strong> : l'IPS « est soumis à une certaine marge d'erreur : ainsi, il est conseillé de ne pas sur-interpréter des différences de 3 points ou moins concernant les IPS moyens des établissements » (fiches IPS).</li>
+<li><strong>Seuils de publication de l'IVAC</strong> : selon la fiche et le guide 2025, les indicateurs sont publiés si au moins <strong>20</strong> élèves sont présents en série générale ; la VA n'est calculée qu'à partir de <strong>40</strong> candidats, et pas si les scores de sixième (ou les professions des parents) sont retrouvés pour moins de 75 % des candidats. Le guide <strong>2023</strong> fixait le seuil de publication à <strong>30</strong> élèves et ne prévoyait pas de seuil de 40 pour la VA. → Vérifié au § 2.3.4.</li>
+<li><strong>Guyane et Mayotte</strong> : les résultats attendus y donnant « des résultats très atypiques », la VA est mise à « ND » pour la <strong>Guyane et Mayotte</strong> dans le guide 2023, pour <strong>Mayotte seulement</strong> dans le guide 2025. → Vérifié au § 2.3.4.</li>
+<li><strong>Seuil de publication de l'IPS</strong> : « L'IPS n'est pas renseigné s'il est calculé sur moins de 5 élèves » (fiche IPS à partir de 2023). → Valeurs manquantes vérifiées au § 2.3.1.</li>
 </ol>
 </div>
 </div>
@@ -10366,6 +10410,84 @@ Collèges sans IPS publié (fichier à partir de 2023) :
 </div>
 </div>
 </div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=d5529357">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [12]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># VA manquante (%) en Guyane et à Mayotte, par session : règle « ND » des guides IVAC</span>
+<span class="n">va_dom</span> <span class="o">=</span> <span class="p">(</span><span class="n">ivac</span><span class="p">[</span><span class="n">ivac</span><span class="p">[</span><span class="s2">"Académie"</span><span class="p">]</span><span class="o">.</span><span class="n">isin</span><span class="p">([</span><span class="s2">"GUYANE"</span><span class="p">,</span> <span class="s2">"MAYOTTE"</span><span class="p">])]</span>
+          <span class="o">.</span><span class="n">groupby</span><span class="p">([</span><span class="s2">"Académie"</span><span class="p">,</span> <span class="s2">"Session"</span><span class="p">])[</span><span class="s2">"VA de la note G"</span><span class="p">]</span>
+          <span class="o">.</span><span class="n">apply</span><span class="p">(</span><span class="k">lambda</span> <span class="n">s</span><span class="p">:</span> <span class="nb">round</span><span class="p">(</span><span class="n">s</span><span class="o">.</span><span class="n">isna</span><span class="p">()</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span> <span class="o">*</span> <span class="mi">100</span><span class="p">,</span> <span class="mi">1</span><span class="p">))</span><span class="o">.</span><span class="n">unstack</span><span class="p">())</span>
+<span class="n">va_dom</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child jp-OutputArea-executeResult">
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[12]:</div>
+<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
+<div>
+<style scoped="">
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th>Session</th>
+<th>2022</th>
+<th>2023</th>
+<th>2024</th>
+<th>2025</th>
+</tr>
+<tr>
+<th>Académie</th>
+<th></th>
+<th></th>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>GUYANE</th>
+<td>100.0</td>
+<td>100.0</td>
+<td>100.0</td>
+<td>56.8</td>
+</tr>
+<tr>
+<th>MAYOTTE</th>
+<td>100.0</td>
+<td>100.0</td>
+<td>100.0</td>
+<td>100.0</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+</div>
 </div>
 <div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=2faa3a8e">
 <div class="jp-Cell-inputWrapper" tabindex="0">
@@ -10373,7 +10495,7 @@ Collèges sans IPS publié (fichier à partir de 2023) :
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p><strong>Lecture.</strong> Le nombre minimal de candidats publiés passe de <strong>30</strong> en 2022 et 2023 à <strong>20</strong> en 2024 et 2025 : le seuil de publication des résultats bruts semble avoir été abaissé, et la fiche actuelle indique bien 20. Pour la VA, la règle des 40 candidats n'apparaît qu'<strong>à partir de 2024</strong>. En 2022 et 2023, une VA est publiée pour la plupart des collèges de moins de 40 candidats (215 sur 237, puis 211 sur 220). En 2024 et 2025, aucune ne l'est (0 sur 454, puis 0 sur 465). Cela explique en partie la hausse des VA manquantes ces deux années. [À COMPLÉTER : vérifier dans les archives des fiches l'évolution des règles de publication.] <strong>Conséquence</strong> : l'ensemble des collèges publiés, et de ceux qui ont une note attendue, change d'une session à l'autre.</p>
+<p><strong>Lecture.</strong> Le nombre minimal de candidats publiés passe de <strong>30</strong> en 2022 et 2023 à <strong>20</strong> en 2024 et 2025. C'est conforme aux guides méthodologiques : 30 élèves dans le guide 2023, 20 dans le guide 2025. Pour la VA, la règle des 40 candidats n'apparaît qu'<strong>à partir de 2024</strong>. En 2022 et 2023, une VA est publiée pour la plupart des collèges de moins de 40 candidats (215 sur 237, puis 211 sur 220). En 2024 et 2025, aucune ne l'est (0 sur 454, puis 0 sur 465). Cela aussi est conforme aux guides : la règle des 40 candidats figure dans le guide 2025, pas dans celui de 2023 (nous n'avons pas lu le guide 2024, mais les données de 2024 suivent déjà la règle). Cela explique en partie la hausse des VA manquantes ces deux années. Enfin, le tableau ci-dessus montre que la VA est absente à <strong>100 % à Mayotte</strong> sur les quatre sessions et <strong>en Guyane de 2022 à 2024</strong>, puis seulement en partie en 2025 : c'est la règle « ND » pour l'outre-mer décrite au § 1.7, qui ne vise plus que Mayotte en 2025. <strong>Conséquence</strong> : l'ensemble des collèges publiés, et de ceux qui ont une note attendue, change d'une session à l'autre.</p>
 <h3 id="2.3.5-Coh%C3%A9rence-des-codes">2.3.5 Cohérence des codes<a class="anchor-link" href="#2.3.5-Coh%C3%A9rence-des-codes">¶</a></h3>
 </div>
 </div>
@@ -10383,7 +10505,7 @@ Collèges sans IPS publié (fichier à partir de 2023) :
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [12]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [13]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1) Format des UAI : 7 chiffres + 1 lettre</span>
@@ -10436,7 +10558,7 @@ Longueur des codes département :
   ips_2023  {2: 20217, 3: 844} ex. ['01', '02', '03', '04', '05', '06']
 
 Nombre d'académies : {'ivac': 30, 'ips_2022': 30, 'ips_2023': 34}
-Académies présentes dans un fichier IPS mais pas dans l'IVAC : {'ST PIERRE ET MIQUELON', 'WALLIS ET FUTUNA', 'NOUVELLE CALEDONIE', 'POLYNESIE FRANCAISE'}
+Académies présentes dans un fichier IPS mais pas dans l'IVAC : {'POLYNESIE FRANCAISE', 'WALLIS ET FUTUNA', 'NOUVELLE CALEDONIE', 'ST PIERRE ET MIQUELON'}
 </pre>
 </div>
 </div>
@@ -10511,7 +10633,7 @@ Académies présentes dans un fichier IPS mais pas dans l'IVAC : {'ST PIERRE ET 
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [13]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [14]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># --- Harmonisation de l'IVAC : noms courts sans accents, secteur recodé ---</span>
@@ -10573,7 +10695,7 @@ Académies présentes dans un fichier IPS mais pas dans l'IVAC : {'ST PIERRE ET 
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [14]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [15]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># --- Jointure : sessions 2023 à 2025 de l'IVAC  ×  IPS de l'année scolaire correspondante ---</span>
@@ -10745,13 +10867,7 @@ Académies présentes dans un fichier IPS mais pas dans l'IVAC : {'ST PIERRE ET 
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Collèges de l'IPS absents de l'IVAC, par session :</pre>
-</div>
-</div>
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre> {2023: 360, 2024: 170, 2025: 171}
+<pre>Collèges de l'IPS absents de l'IVAC, par session : {2023: 360, 2024: 170, 2025: 171}
 Secteurs discordants après harmonisation : 0
 Lignes appariées mais sans valeur d'IPS (IPS non publié) : 0
 </pre>
@@ -10775,7 +10891,7 @@ Lignes appariées mais sans valeur d'IPS (IPS non publié) : 0
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [15]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [16]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># Nettoyage des colonnes techniques de la jointure</span>
@@ -10851,7 +10967,7 @@ Lignes appariées mais sans valeur d'IPS (IPS non publié) : 0
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [16]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [17]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># Note attendue officielle (absente du fichier, mais calculable)</span>
@@ -11060,7 +11176,7 @@ Lignes appariées mais sans valeur d'IPS (IPS non publié) : 0
 <ul>
 <li><code>note_attendue</code> n'est disponible que lorsque la VA est publiée (§ 2.3.1).</li>
 <li><code>note_ecrit_g_n1</code> est disponible pour la grande majorité des lignes. Elle manque surtout pour les collèges non publiés l'année précédente.</li>
-<li><code>segpa</code> est toujours renseignée par construction. Attention : si une SEGPA existe mais qu'aucun de ses élèves n'est présent, l'indicatrice vaudra 0. [À COMPLÉTER : vérifier sur la fiche la définition exacte de la colonne.]</li>
+<li><code>segpa</code> est toujours renseignée par construction. Selon le guide IVAC 2025, la colonne est la « part des élèves de 3ème Segpa présents aux épreuves du brevet », et elle vaut « NS » (non significatif) si le collège compte <strong>moins de 5 élèves</strong> de troisième Segpa. L'indicatrice vaut donc 0 pour un collège sans SEGPA, mais aussi pour un collège dont la SEGPA a moins de 5 élèves de troisième : c'est une approximation.</li>
 <li><code>ips_moyen_departement</code> inclut l'IPS du collège lui-même et ne porte que sur les collèges publiés. Une variante « hors collège » pourra être testée plus tard.</li>
 </ul>
 </div>
@@ -11082,7 +11198,7 @@ Lignes appariées mais sans valeur d'IPS (IPS non publié) : 0
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [17]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [18]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">sessions</span> <span class="o">=</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">ivac_h</span><span class="p">[</span><span class="s2">"session"</span><span class="p">]</span><span class="o">.</span><span class="n">unique</span><span class="p">())</span>
@@ -11231,7 +11347,7 @@ Lignes appariées mais sans valeur d'IPS (IPS non publié) : 0
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [18]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [19]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="mi">6</span><span class="p">))</span>
@@ -11265,7 +11381,7 @@ Lignes appariées mais sans valeur d'IPS (IPS non publié) : 0
 </div>
 </div>
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[18]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[19]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
 <style scoped="">
@@ -11335,7 +11451,7 @@ Lignes appariées mais sans valeur d'IPS (IPS non publié) : 0
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [19]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [20]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">fig</span><span class="p">,</span> <span class="n">axes</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">14</span><span class="p">,</span> <span class="mi">7</span><span class="p">),</span> <span class="n">gridspec_kw</span><span class="o">=</span><span class="p">{</span><span class="s2">"width_ratios"</span><span class="p">:</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">]})</span>
@@ -11548,7 +11664,7 @@ Lignes appariées mais sans valeur d'IPS (IPS non publié) : 0
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [20]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [21]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># Moyenne simple des collèges et moyenne pondérée par le nombre de candidats</span>
@@ -11673,7 +11789,7 @@ Lignes appariées mais sans valeur d'IPS (IPS non publié) : 0
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [21]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [22]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">OUTRE_MER</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"GUADELOUPE"</span><span class="p">,</span> <span class="s2">"MARTINIQUE"</span><span class="p">,</span> <span class="s2">"GUYANE"</span><span class="p">,</span> <span class="s2">"LA REUNION"</span><span class="p">,</span> <span class="s2">"MAYOTTE"</span><span class="p">]</span>
@@ -11824,7 +11940,7 @@ Lignes appariées mais sans valeur d'IPS (IPS non publié) : 0
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p><strong>Lecture.</strong> Les académies d'outre-mer restent sous la moyenne de la métropole pendant toute la période. <strong>Mayotte</strong> se distingue nettement : sa note moyenne passe de <strong>5,69 en 2024 à 10,53 en 2025</strong>. La hausse concerne les <strong>22 collèges</strong> présents les deux années, avec +4,84 points en moyenne. Le taux de réussite moyen évolue beaucoup moins (de 72,50 % à 76,14 %). <strong>Nous n'avons pas d'explication établie à cette rupture et n'en avançons aucune.</strong> [À COMPLÉTER PAR NOUS : rechercher une source officielle sur la session 2025 à Mayotte.] Par ailleurs, la VA n'est <strong>jamais publiée à Mayotte</strong> (100 % de valeurs manquantes) : la note attendue officielle n'y est donc pas disponible. Comme la session 2025 doit servir de test, ce point devra être traité explicitement au livrable final, par exemple en excluant Mayotte, en ajoutant une indicatrice ou en l'analysant à part.</p>
+<p><strong>Lecture.</strong> Les académies d'outre-mer restent sous la moyenne de la métropole pendant toute la période. <strong>Mayotte</strong> se distingue nettement : sa note moyenne passe de <strong>5,69 en 2024 à 10,53 en 2025</strong>. La hausse concerne les <strong>22 collèges</strong> présents les deux années, avec +4,84 points en moyenne. Le taux de réussite moyen évolue beaucoup moins (de 72,50 % à 76,14 %). <strong>Une explication probable est documentée par la presse</strong> : selon <a href="https://www.franceinfo.fr/brevet/brevet-2025-decouvrez-les-resultats-officiels-des-academies-de-mayotte-de-la-reunion-et-de-corse-publies-ce-lundi_7355052.html">franceinfo (7 juillet 2025)</a>, après le cyclone Chido (décembre 2024), « les 7 418 candidats mahorais inscrits au brevet ont ainsi vu leurs épreuves du mois de juin annulées », et « leurs résultats au contrôle continu comptent exceptionnellement pour 100% de la note finale ». La colonne <code>Note à l'écrit G</code> est pourtant renseignée pour Mayotte en 2025 : <strong>ce qu'elle mesure cette année-là n'est pas documenté</strong> dans les fichiers ni dans le guide, et elle n'est pas comparable aux autres sessions. Nous n'avons pas trouvé de texte officiel (arrêté, communiqué) confirmant l'annulation. Par ailleurs, la VA n'est <strong>jamais publiée à Mayotte</strong> (100 % de valeurs manquantes) : la note attendue officielle n'y est donc pas disponible. Comme la session 2025 doit servir de test, <strong>nous prévoyons d'exclure Mayotte 2025 de l'évaluation</strong> au livrable final (et d'analyser Mayotte à part), puisque la cible n'y mesure pas la même chose.</p>
 </div>
 </div>
 </div>
@@ -11844,7 +11960,7 @@ Lignes appariées mais sans valeur d'IPS (IPS non publié) : 0
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [22]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [23]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># Moyenne de l'IPS par année scolaire et par secteur (fichiers IPS complets, y compris 2025-2026)</span>
@@ -12036,7 +12152,7 @@ Lignes appariées mais sans valeur d'IPS (IPS non publié) : 0
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [23]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [24]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">fig</span><span class="p">,</span> <span class="n">axes</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">13</span><span class="p">,</span> <span class="mi">5</span><span class="p">))</span>
@@ -12069,7 +12185,7 @@ Lignes appariées mais sans valeur d'IPS (IPS non publié) : 0
 </div>
 </div>
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[23]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[24]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
 <style scoped="">
@@ -12138,7 +12254,7 @@ Lignes appariées mais sans valeur d'IPS (IPS non publié) : 0
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [24]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [25]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">VARS_CORR</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"note_ecrit_g"</span><span class="p">,</span> <span class="s2">"ips"</span><span class="p">,</span> <span class="s2">"ips_ecart_type"</span><span class="p">,</span> <span class="s2">"ips_moyen_departement"</span><span class="p">,</span> <span class="s2">"nb_candidats_g"</span><span class="p">,</span>
@@ -12183,7 +12299,7 @@ Lignes appariées mais sans valeur d'IPS (IPS non publié) : 0
 </div>
 </div>
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[24]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[25]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
 <style scoped="">
@@ -12363,7 +12479,7 @@ Lignes appariées mais sans valeur d'IPS (IPS non publié) : 0
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [25]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [26]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># Les mêmes listes en code, réutilisées au livrable final ; contrôle que chaque colonne est classée</span>
@@ -12417,7 +12533,7 @@ Lignes appariées mais sans valeur d'IPS (IPS non publié) : 0
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [26]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [27]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">PROCESSED</span><span class="o">.</span><span class="n">mkdir</span><span class="p">(</span><span class="n">parents</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">exist_ok</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
@@ -12491,7 +12607,17 @@ N'invente aucun fait sur les données : si une information manque, dis-le.
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>[À COMPLÉTER PAR NOUS : réponse de l'IA (identifiée comme telle par un encadré 🤖), notre analyse critique de cette réponse et les modifications apportées au notebook.]</p>
+<blockquote>
+<p>🤖 <strong>Réponse de l'IA (Claude, Anthropic) au prompt ci-dessus, reproduite telle quelle.</strong> Elle a été produite par la même IA que celle qui a aidé à écrire le notebook : un second avis par une autre IA serait plus indépendant.</p>
+</blockquote>
+<p><strong>1. Jointure — gravité faible.</strong> La correspondance session N ↔ IPS (N−1)-(N) est correcte et le taux de 99,99 % est convaincant ; la concordance du secteur est un bon contrôle. Deux réserves : les 3 collèges non appariés semblent liés à un changement d'UAI ou de nom (« COLLEGE LES LOGES » devenu « COLLEGE LEGION HONNEUR LES LOGES ») : à vérifier plutôt qu'à supprimer. Et <code>ips_moyen_departement</code> inclut le collège lui-même et ne porte que sur les collèges publiés. <em>Correction</em> : le calculer à partir du fichier IPS complet, hors collège.</p>
+<p><strong>2. Mayotte et outre-mer — gravité forte.</strong> Si les épreuves de juin 2025 ont été annulées à Mayotte, la cible de Mayotte 2025 ne mesure pas la même chose : la garder dans le test fausserait les métriques, et la garder dans un entraînement futur aussi. La Guyane, avec les notes les plus basses et une VA longtemps absente, risque de dominer le RMSE. <em>Correction</em> : exclure Mayotte 2025, rapporter les métriques avec et sans outre-mer, envisager une indicatrice « outre-mer ».</p>
+<p><strong>3. Choix de la cible — gravité moyenne.</strong> La note à l'écrit est un meilleur choix que le taux de réussite (un pourcentage plafonné à 100 %, alors que la note est continue) et que la VA (bruitée). Mais la comparaison avec l'attendu de la DEPP est <strong>déséquilibrée dans les deux sens</strong> : la DEPP utilise des données individuelles que vous n'avez pas (scores de sixième, § 1.1), mais son attendu est calculé <strong>après</strong> la session, sur les candidats réellement présents, et la VA moyenne est nulle (§ 2.3.3), ce qui suggère qu'il est calé sur le niveau de la session et intègre donc la dérive que votre modèle devra prévoir. <em>Correction</em> : comparer aussi sur l'écart à la moyenne de la session, et présenter l'attendu comme une borne « informée », pas comme un concurrent à armes égales.</p>
+<p><strong>4. Fuites de données — gravité moyenne.</strong> La liste des exclusions est complète pour les colonnes de résultats. Le point faible est <code>nb_candidats_g</code> : c'est un nombre de <strong>présents</strong> à l'examen, connu seulement après l'épreuve ; le nombre d'inscrits est proche mais n'est pas dans les fichiers. La note N−1 et l'IPS sont légitimes. <em>Correction</em> : garder <code>nb_candidats_g</code> comme approximation documentée, ou tester les modèles sans elle.</p>
+<p><strong>5. Représentativité — gravité moyenne.</strong> Le jeu ne couvre que les collèges publiés : environ 360 collèges de l'IPS manquent en 2023, et la population change en 2024 avec l'abaissement du seuil de 30 à 20 candidats (petits collèges ajoutés). Le saut de l'IPS du privé crée lui aussi un décalage entre 2023 et 2024-2025. Les conclusions ne valent donc que pour les collèges d'au moins 20 à 30 candidats. <em>Correction</em> : tester un entraînement restreint aux collèges de 30 candidats ou plus, et un entraînement sur 2024 seul.</p>
+<p><strong>Notre analyse de cette réponse et modifications apportées</strong></p>
+<p>Modifications déjà faites à la suite de cette critique et des recherches associées : l'annulation des épreuves 2025 à Mayotte est documentée (§ 2.6.5) et l'exclusion de Mayotte 2025 du test est prévue (§ 4) ; les seuils de publication et la règle « ND » outre-mer sont désormais sourcés par les guides de la DEPP (§ 1.7, § 2.3.4).</p>
+<p>[À COMPLÉTER PAR NOUS : notre analyse critique de cette réponse (points pertinents, points discutables) et les autres modifications que nous décidons.]</p>
 </div>
 </div>
 </div>
@@ -12503,7 +12629,7 @@ N'invente aucun fait sur les données : si une information manque, dis-le.
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h1 id="4.-Prochaines-%C3%A9tapes-(livrable-final)">4. Prochaines étapes (livrable final)<a class="anchor-link" href="#4.-Prochaines-%C3%A9tapes-(livrable-final)">¶</a></h1><ul>
-<li><strong>Découpage temporel</strong> : entraînement sur les sessions 2023-2024, test sur 2025. Pas de découpage aléatoire, pour éviter qu'un même collège se retrouve à la fois dans l'entraînement et dans le test. L'effet du saut de l'IPS du privé entre 2023 et 2024 sera à contrôler.</li>
+<li><strong>Découpage temporel</strong> : entraînement sur les sessions 2023-2024, test sur 2025. Pas de découpage aléatoire, pour éviter qu'un même collège se retrouve à la fois dans l'entraînement et dans le test. L'effet du saut de l'IPS du privé entre 2023 et 2024 sera à contrôler. <strong>Mayotte 2025 sera exclue du test</strong> (épreuves annulées, § 2.6.5), et les métriques seront données avec et sans l'outre-mer.</li>
 <li><strong>Modèles</strong> : une référence naïve (moyenne, puis note N−1), une régression linéaire, Ridge, une forêt aléatoire et du gradient boosting, <strong>avec et sans la note N−1</strong>.</li>
 <li><strong>Métriques</strong> : RMSE, MAE, R².</li>
 <li><strong>Comparaison avec la note attendue officielle</strong> de la DEPP, sur les collèges où elle est disponible.</li>
