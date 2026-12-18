@@ -70,4 +70,4 @@ mon-projet-ml/
 
 ## Usage de l'IA générative
 
-Une IA générative (Claude, Anthropic) a été utilisée pour proposer des jeux de données et des problématiques, pour réaliser une première exploration des données et pour produire le code et la structure du notebook (Claude Code). Toutes ses contributions sont signalées dans le notebook par un encadré 🤖. Tous les chiffres cités ont été recalculés dans des cellules exécutées, puis relus par nous.
+Le notebook a été préparé avec l'aide de Claude Code (Anthropic), puis relu et adapté par nous ; c'est indiqué en haut du notebook. Tous les chiffres cités proviennent de cellules exécutées.
