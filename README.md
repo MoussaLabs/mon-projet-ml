@@ -1,7 +1,7 @@
 # Prédire la note moyenne au brevet des collèges à partir de données publiques
 
 Projet de Machine Learning, M2 SIAD, Université de Lille (enseignant : N. Veerapen).
-Binôme : Moussa Menhouk, [NOM 2].
+Auteurs : Moussa Menhouk et Dargus Mwete.
 
 ## Problématique
 
@@ -14,13 +14,14 @@ Peut-on prédire la note moyenne à l'écrit au diplôme national du brevet (DNB
 
 ## Sources des données
 
-Les trois jeux sont produits par la DEPP (ministère de l'Éducation nationale) et publiés sur data.gouv.fr :
+Les deux jeux sont produits par la DEPP (ministère de l'Éducation nationale) et publiés sur data.gouv.fr :
 
 | Fichier (`data/raw/`) | Jeu de données | Licence affichée |
 |---|---|---|
 | `fr-en-indicateurs-valeur-ajoutee-colleges.csv` | [Indicateurs de valeur ajoutée des collèges](https://www.data.gouv.fr/datasets/indicateurs-de-valeur-ajoutee-des-colleges) (sessions 2022 à 2025) | Licence Ouverte 2.0 |
-| `fr-en-ips-colleges-ap2022.csv` | [Indices de position sociale dans les collèges (2022)](https://www.data.gouv.fr/datasets/indices-de-position-sociale-dans-les-colleges-a-partir-de-2022) | Licence Ouverte 2.0 |
 | `fr-en-ips-colleges-ap2023.csv` | [Indices de position sociale des collèges (à partir de 2023)](https://www.data.gouv.fr/datasets/ips-colleges-a-partir-de-2023) | non spécifiée sur la fiche |
+
+Le fichier IPS de la rentrée 2022 n'est pas utilisé : son format est différent et le calcul de l'IPS du privé a changé à la rentrée 2023 (voir la partie 1.5 du notebook). Les observations sont les sessions 2024 et 2025.
 
 Les fichiers de `data/raw/` ne sont jamais modifiés. Le jeu joint et nettoyé (`data/processed/colleges_ivac_ips.csv`) est généré par le notebook.
 
@@ -56,7 +57,7 @@ mon-projet-ml/
 ├── README.md
 ├── requirements.txt
 ├── data/
-│   ├── raw/          # les 3 CSV d'origine (non modifiés)
+│   ├── raw/          # les 2 CSV d'origine (non modifiés)
 │   └── processed/    # jeu joint IVAC + IPS, généré par le notebook
 ├── notebooks/
 │   ├── 01_livrable_preliminaire.ipynb
