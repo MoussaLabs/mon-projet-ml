@@ -3,8 +3,6 @@
 Projet de Machine Learning, M2 SIAD, Université de Lille (enseignant : N. Veerapen).
 Binôme : Moussa Menhouk, [NOM 2].
 
-Dépôt : https://github.com/moussalabs/mon-projet-ml
-
 ## Problématique
 
 Peut-on prédire la note moyenne à l'écrit au diplôme national du brevet (DNB) d'un collège à partir de données publiques (profil social mesuré par l'IPS, secteur, académie, taille) ? Et peut-on faire aussi bien que le résultat « attendu » calculé par le ministère (DEPP) ? La cible principale est la note moyenne à l'écrit de la série générale (régression). Une variante en classification (au-dessus ou en dessous de la médiane nationale) est prévue pour le livrable final.
@@ -51,21 +49,19 @@ jupyter nbconvert --to notebook --execute --inplace notebooks/01_livrable_prelim
 jupyter nbconvert --to html notebooks/01_livrable_preliminaire.ipynb
 ```
 
-## Structure du dépôt
+## Structure du projet
 
 ```
 mon-projet-ml/
 ├── README.md
 ├── requirements.txt
-├── .gitignore
 ├── data/
 │   ├── raw/          # les 3 CSV d'origine (non modifiés)
 │   └── processed/    # jeu joint IVAC + IPS, généré par le notebook
 ├── notebooks/
 │   ├── 01_livrable_preliminaire.ipynb
 │   └── 01_livrable_preliminaire.html
-├── src/, tests/, configs/, models/   # squelette de code pour le livrable final (non utilisé ici)
-└── livrable_preliminaire.zip   # archive déposée sur Moodle (non versionnée)
+└── src/, tests/, configs/, models/   # squelette de code pour le livrable final (non utilisé ici)
 ```
 
 ## Usage de l'IA générative
